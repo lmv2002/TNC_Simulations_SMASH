@@ -8,9 +8,9 @@ You must have built [SMASH](https://github.com/smash-transport/smash). You also 
 
 ## How to simulate TNCs
 
-Go inside the `smash/build` folder in SMASH and download this repository:
+Go inside the `smash/build` folder in SMASH and clone this repository:
 ```console
-wget https://github.com/lmv2002/TNC_Simulations_SMASH
+git clone https://github.com/lmv2002/TNC_Simulations_SMASH
 ```
 
 Inside the `submit_smash_tnc.sh` file you can adjust the directory filepaths and collision parameters as desired.

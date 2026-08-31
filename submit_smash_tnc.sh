@@ -3,7 +3,7 @@
 set -euo pipefail
 
 #Declare from which directory you are working and where to access the desired smash version
-WORKING_DIR="/home/luism/smash/build/TNC_simulation"
+WORKING_DIR="/home/luism/smash/build/TNC_Simulations_SMASH"
 BUILD_DIR="${WORKING_DIR%%/TNC_simulation*}"
 export WORKING_DIR
 
