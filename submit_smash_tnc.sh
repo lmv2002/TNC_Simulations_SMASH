@@ -4,11 +4,11 @@ set -euo pipefail
 
 #Declare from which directory you are working and where to access the desired smash version
 WORKING_DIR="/home/luism/smash/build/TNC_Simulations_SMASH"
-BUILD_DIR="${WORKING_DIR%%/TNC_simulation*}"
+BUILD_DIR="${WORKING_DIR%%/TNC_Simulations_SMASH*}"
 export WORKING_DIR
 
 # Parameters for the collisions
-EVENTS="3"
+EVENTS="2"
 ENERGY="3.0"
 ENERGY_FILENAMES="${ENERGY//./_}" # just so there is no "." in filenames
 NUCLEUS_NAME="Au" #This is simply used for file naming
