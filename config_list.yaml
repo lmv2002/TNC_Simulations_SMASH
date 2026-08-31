@@ -1,0 +1,19 @@
+Logging:
+    default: INFO
+General:
+    Modus: List
+    Time_Step_Mode: None
+    Delta_Time: 0.1
+    End_Time: 
+    Randomseed: -1
+    Nevents: 
+Output:
+    Output_Times: 
+    Particles:
+        Format: ["Oscar2013"]
+        Extended: true
+        Only_Final: 
+Modi:
+    List:
+        File_Directory: 
+        Filename: 
