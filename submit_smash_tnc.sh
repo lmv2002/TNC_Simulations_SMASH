@@ -8,7 +8,7 @@ BUILD_DIR="${WORKING_DIR%%/TNC_Simulations_SMASH*}"
 export WORKING_DIR
 
 # Parameters for the collisions
-EVENTS="2"
+EVENTS="3"
 ENERGY="3.0"
 ENERGY_FILENAMES="${ENERGY//./_}" # just so there is no "." in filenames
 NUCLEUS_NAME="Au" #This is simply used for file naming
