@@ -4,20 +4,35 @@ This repository enables the simulation of Triple Nuclear Collisions (TNCs) in SM
 
 ## Prerequisites
 
-You must have built [SMASH](https://github.com/smash-transport/smash). You also need a virtual environment with NumPy.
+If you are want to run locally in your device, you must have built [SMASH](https://github.com/smash-transport/smash). You also need a virtual environment with NumPy. 
+
+In case you are using a cluster, you will need a container with SMASH and a container with Python and NumPy.
 
 ## How to simulate TNCs
-
+### Locally
 Go inside the `smash/build` folder in SMASH and clone this repository:
 ```console
 git clone https://github.com/lmv2002/TNC_Simulations_SMASH
 ```
 
-Inside the `submit_smash_tnc.sh` file you can adjust the directory filepaths and collision parameters as desired.
+Inside the `submit_smash_tnc.sh` file you can adjust the directory filepath and collision parameters as desired.
 
 Finally, you simply have to run the `submit_smash_tnc.sh` file:
 ```console
 bash submit_smash_tnc.sh
+```
+
+### On a Cluster
+Clone this repository where you desire:
+```console
+git clone https://github.com/lmv2002/TNC_Simulations_SMASH
+```
+
+Inside the `submit_smash_tnc_cluster.bash` file you can adjust the container filepaths, directory filepath and collision parameters as desired.
+
+Finally, you simply have to run the `submit_smash_tnc_cluster.bash` file on the cluster, for example with:
+```console
+sbatch submit_smash_tnc_cluster.bash
 ```
 
 ### Notes
