@@ -4,7 +4,7 @@ This repository enables the simulation of Triple Nuclear Collisions (TNCs) in SM
 
 ## Prerequisites
 
-If you are want to run locally in your device, you must have built [SMASH](https://github.com/smash-transport/smash). You also need a virtual environment with NumPy. 
+If you want to run locally in your device, you must have built [SMASH](https://github.com/smash-transport/smash). You also need a virtual environment with NumPy. 
 
 In case you are using a cluster, you will need a container with SMASH and a container with Python and NumPy.
 
